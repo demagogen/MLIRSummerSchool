@@ -93,4 +93,14 @@ def List_PushBackOp : List_Op<"push_back",
   ];
 }
 
+def List_IsEmpty : List_Op<"is_empty"> {
+    let summary = "is list empty";
+    let description = [{
+        Returns bool result 1 if list is empty and 0 if list is not empty
+    }];
+
+    let arguments = (ins List_ListType:$input); // List as input
+    let results   = (outs I1:$result);          // Return bool
+}
+
 #endif // MLIR_DIALECT_LIST_IR_LISTOPS
