@@ -113,4 +113,14 @@ def List_Print : List_Op<"print"> {
     let results   = (outs);
 }
 
+def List_Range : List_Op<"range"> {
+    let summary = "make and fill list with values in range";
+    let description = [{
+        Fill as arguments two numbers which mean range and fill list with numbers in this range
+    }];
+
+    let arguments = (ins I32:$left, I32:$right);
+    let results   = (outs List_ListType:$result);
+}
+
 #endif // MLIR_DIALECT_LIST_IR_LISTOPS
