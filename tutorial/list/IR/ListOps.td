@@ -103,4 +103,14 @@ def List_IsEmpty : List_Op<"is_empty"> {
     let results   = (outs I1:$result);          // Return bool
 }
 
+def List_Print : List_Op<"print"> {
+    let summary = "print list elements";
+    let description = [{
+        Print list elements
+    }];
+
+    let arguments = (ins List_ListType:$input);
+    let results   = (outs);
+}
+
 #endif // MLIR_DIALECT_LIST_IR_LISTOPS
