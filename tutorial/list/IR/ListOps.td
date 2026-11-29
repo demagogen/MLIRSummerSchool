@@ -123,4 +123,14 @@ def List_Range : List_Op<"range"> {
     let results   = (outs List_ListType:$result);
 }
 
+def List_Reverse : List_Op<"reverse"> {
+    let summary = "reverse list elements";
+    let description = [{
+        Reverse elements of list
+    }];
+
+    let arguments = (ins List_ListType:$input);
+    let results   = (outs List_ListType:$result);
+}
+
 #endif // MLIR_DIALECT_LIST_IR_LISTOPS
